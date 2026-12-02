@@ -21,6 +21,7 @@ import {V11_VIDEOS, V11Video} from './v11/Film11';
 import {V12_VIDEOS, V12Video} from './v12/Ads12';
 import {V13_VIDEOS, V13Video} from './v13/Ads13';
 import {MOZON_VIDEOS, MozonVideo} from './mozon/Mozon';
+import {ESPAGNOL_VIDEOS, EspagnolVideo} from './mozon/espagnol/Espagnol';
 import {MOZON_STATICS, MozonStatic} from './mozon/StaticsMozon';
 import {MOZON_STATICS2, MozonStatic2} from './mozon/StaticsMozon2';
 import {MOZON_STATICS3, MozonStatic3} from './mozon/StaticsMozon3';
@@ -163,6 +164,11 @@ export const Root: React.FC = () => (
 		<Folder name="AlMozon-Italien">
 			{ITALIEN_STILLS.map((s) => (
 				<Composition key={s.id} id={s.id} component={s.C} durationInFrames={1} fps={FPS} width={1080} height={1920} />
+			))}
+		</Folder>
+		<Folder name="AlMozon-Espagnol">
+			{ESPAGNOL_VIDEOS.map((v) => (
+				<Composition key={v.id} id={v.id} component={EspagnolVideo} durationInFrames={v.dur} fps={FPS} width={stageFor(v.fmt).W} height={stageFor(v.fmt).H} defaultProps={{id: v.id}} />
 			))}
 		</Folder>
 		<Folder name="AlMozon">

@@ -17,9 +17,9 @@ import {TIMINGS} from './timingsMozon';
 
 const LEAD = 2; // le texte devance la voix de 2 images
 const HOLD = 60; // l'écran final reste 2 s après la voix
-const Sfx: React.FC<React.ComponentProps<typeof Sfx8>> = ({at, ...r}) => <Sfx8 at={Math.max(0, at - M.sfxLead)} {...r} />;
+export const Sfx: React.FC<React.ComponentProps<typeof Sfx8>> = ({at, ...r}) => <Sfx8 at={Math.max(0, at - M.sfxLead)} {...r} />;
 
-const useLay = () => {
+export const useLay = () => {
 	const {vertical, top, h, W, H} = useStage();
 	return {vertical, top, h, W, H, cy: vertical ? top + h / 2 : H / 2};
 };
@@ -27,7 +27,7 @@ const useLay = () => {
 // ---------------------------------------------------------------- petits éléments
 
 /** Mot ou phrase qui entre (ressort : opacité + montée + échelle) et sort plus vite. */
-const Word: React.FC<{at: number; text: string; y: number; size: number; color?: string; font?: string; weight?: number; until?: number; latin?: boolean; shadow?: boolean}> = ({
+export const Word: React.FC<{at: number; text: string; y: number; size: number; color?: string; font?: string; weight?: number; until?: number; latin?: boolean; shadow?: boolean}> = ({
 	at, text, y, size, color = M.white, font, weight, until, latin, shadow = true,
 }) => {
 	const f = useCurrentFrame();
@@ -84,7 +84,7 @@ export const Icon: React.FC<{k: IconK; size: number; color?: string}> = ({k, siz
 };
 
 /** Pastille icône + texte (bienfait, horaire, service). */
-const Chip: React.FC<{at: number; icon?: IconK; text: string; size: number; bg?: string; color?: string; latin?: boolean; from?: 'left' | 'right'}> = ({at, icon, text, size, bg = M.white, color = M.ink, latin, from = 'right'}) => {
+export const Chip: React.FC<{at: number; icon?: IconK; text: string; size: number; bg?: string; color?: string; latin?: boolean; from?: 'left' | 'right'}> = ({at, icon, text, size, bg = M.white, color = M.ink, latin, from = 'right'}) => {
 	const f = useCurrentFrame();
 	if (f < at) return null;
 	const p = spring({frame: f - at, fps: 30, config: M.spring.snappy});
@@ -98,7 +98,7 @@ const Chip: React.FC<{at: number; icon?: IconK; text: string; size: number; bg?:
 };
 
 /** Bandeau orange en haut (amorce). */
-const Kick: React.FC<{at: number; text: string; y: number; size?: number; latin?: boolean; bg?: string; color?: string; until?: number}> = ({at, text, y, size = 60, latin, bg = M.orange, color = M.white, until}) => {
+export const Kick: React.FC<{at: number; text: string; y: number; size?: number; latin?: boolean; bg?: string; color?: string; until?: number}> = ({at, text, y, size = 60, latin, bg = M.orange, color = M.white, until}) => {
 	const f = useCurrentFrame();
 	if (f < at || (until !== undefined && f >= until)) return null;
 	const p = at === 0 ? 1 : spring({frame: f - at, fps: 30, config: M.spring.snappy});
@@ -110,7 +110,7 @@ const Kick: React.FC<{at: number; text: string; y: number; size?: number; latin?
 };
 
 /** Plan du centre, plein cadre, avec un dégradé pour lire le texte. */
-const Shot: React.FC<{src: string; trim: number; pos?: string; rate?: number; dark?: number}> = ({src, trim, pos = '50% 50%', rate = 1, dark = 0.55}) => (
+export const Shot: React.FC<{src: string; trim: number; pos?: string; rate?: number; dark?: number}> = ({src, trim, pos = '50% 50%', rate = 1, dark = 0.55}) => (
 	<AbsoluteFill>
 		<Clip src={src} trim={trim} pos={pos} rate={rate} zoom={1.04} />
 		<AbsoluteFill style={{background: `linear-gradient(180deg, rgba(0,0,0,${dark}) 0%, rgba(0,0,0,0.05) 38%, rgba(0,0,0,0.05) 58%, rgba(0,0,0,${dark}) 100%)`}} />
@@ -132,7 +132,7 @@ const Shots: React.FC<{dur: number; list: {src: string; trim: number; pos?: stri
 };
 
 /** Fond « maille » crème qui bouge doucement (jamais d'aplat). */
-const Mesh: React.FC<{base?: string}> = ({base = M.cream}) => {
+export const Mesh: React.FC<{base?: string}> = ({base = M.cream}) => {
 	const f = useCurrentFrame();
 	const a = Math.sin(f / 50) * 60;
 	const b = Math.cos(f / 65) * 50;
@@ -143,7 +143,7 @@ const Mesh: React.FC<{base?: string}> = ({base = M.cream}) => {
 	);
 };
 
-const MGrade: React.FC = () => (
+export const MGrade: React.FC = () => (
 	<AbsoluteFill style={{pointerEvents: 'none'}}>
 		<AbsoluteFill style={{backgroundColor: M.orange, mixBlendMode: 'soft-light', opacity: 0.08}} />
 	</AbsoluteFill>
@@ -386,7 +386,7 @@ const Levels: React.FC<{at: number; y: number}> = ({at, y}) => {
 };
 
 /** Pastille « tampon » qui tourne (Prêt ✓, Remise, Gratuit). */
-const Stamp: React.FC<{at: number; text: string; y: number; size: number; icon?: IconK}> = ({at, text, y, size, icon}) => {
+export const Stamp: React.FC<{at: number; text: string; y: number; size: number; icon?: IconK}> = ({at, text, y, size, icon}) => {
 	const f = useCurrentFrame();
 	if (f < at) return null;
 	const p = spring({frame: f - at, fps: 30, config: M.spring.bouncy});
@@ -402,7 +402,7 @@ const Stamp: React.FC<{at: number; text: string; y: number; size: number; icon?:
 
 // ---------------------------------------------------------------- appel final
 
-const CtaScene: React.FC<{dur: number}> = ({dur}) => {
+export const CtaScene: React.FC<{dur: number; place?: string}> = ({dur, place = 'Al Mozon Academy · راداس'}) => {
 	const f = useCurrentFrame();
 	const {vertical, top, h, W, H} = useLay();
 	const lw = vertical ? W * 0.5 : W * 0.38;
@@ -426,7 +426,7 @@ const CtaScene: React.FC<{dur: number}> = ({dur}) => {
 			</div>
 			<div dir="rtl" style={{position: 'absolute', left: 0, right: 0, top: vertical ? top + h * 0.8 : H * 0.76, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 12, fontFamily: F.body, fontWeight: 900, fontSize: 48, color: M.ink, opacity: tw(f, 16, 8)}}>
 				<Icon k="pin" size={56} color={M.orange} />
-				Al Mozon Academy · راداس
+				{place}
 			</div>
 			<svg width={110} height={130} viewBox="0 0 70 80" style={{position: 'absolute', left: W / 2 - 55, top: (vertical ? top + h - 30 : H - 170) + bounce, opacity: tw(f, 20, 6)}}>
 				<path d="M12 10 L35 35 L58 10 M12 40 L35 65 L58 40" stroke={M.orange} strokeWidth={10} fill="none" strokeLinecap="round" strokeLinejoin="round" />
