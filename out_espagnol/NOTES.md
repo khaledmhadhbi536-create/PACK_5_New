@@ -27,3 +27,8 @@ Al Mozon Academy à Radès : cours d'espagnol de zéro, en petits groupes avec d
 👇 WhatsApp : 99 008 008
 ```
 Titre : `Cours d'espagnol à Radès` · Description : `En ligne ou en présentiel`
+
+## v2 (dossier `v2/`, 24 s)
+Voix refaite en une prise : commence par « ¡Hola! », « en présentiel في l'école متاعنا » au lieu de « الفيلا ».
+Accroche : photo flamenco + « ¡Hola! », puis l'illustration Espagne (recadrée sur la carte : vin et sangria hors cadre) + « تحب تحكي الإسباني؟ ». Carte « Présentiel, dans notre école ».
+Code : `aura-ads/src/mozon/espagnol/Espagnol2.tsx` (MZES2-espagnol-9x16 / -4x5). check.py : 13 contrôles, 0 échec.
