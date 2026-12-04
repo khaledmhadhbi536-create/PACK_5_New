@@ -23,6 +23,7 @@ import {V13_VIDEOS, V13Video} from './v13/Ads13';
 import {MOZON_VIDEOS, MozonVideo} from './mozon/Mozon';
 import {ESPAGNOL_VIDEOS, EspagnolVideo} from './mozon/espagnol/Espagnol';
 import {ESPAGNOL2_VIDEOS, Espagnol2Video} from './mozon/espagnol/Espagnol2';
+import {LANGUES_VIDEOS, LanguesVideo} from './mozon/langues/Langues';
 import {MOZON_STATICS, MozonStatic} from './mozon/StaticsMozon';
 import {MOZON_STATICS2, MozonStatic2} from './mozon/StaticsMozon2';
 import {MOZON_STATICS3, MozonStatic3} from './mozon/StaticsMozon3';
@@ -165,6 +166,11 @@ export const Root: React.FC = () => (
 		<Folder name="AlMozon-Italien">
 			{ITALIEN_STILLS.map((s) => (
 				<Composition key={s.id} id={s.id} component={s.C} durationInFrames={1} fps={FPS} width={1080} height={1920} />
+			))}
+		</Folder>
+		<Folder name="AlMozon-Langues">
+			{LANGUES_VIDEOS.map((v) => (
+				<Composition key={v.id} id={v.id} component={LanguesVideo} durationInFrames={v.dur} fps={FPS} width={stageFor(v.fmt).W} height={stageFor(v.fmt).H} defaultProps={{id: v.id}} />
 			))}
 		</Folder>
 		<Folder name="AlMozon-Espagnol-V2">
