@@ -133,3 +133,63 @@ Sur WhatsApp, le message est simple : **« 360 DT par mois, de zéro au B1, avec
 2. **Vendre des packs** (mensualités) plutôt que des sous-niveaux : l'élève reste 6 à 8 mois au lieu de 2, et il n'y a pas de nouvelle pub à payer pour le retenir.
 3. **Plus de classes en ligne** : elles n'occupent pas de salle, donc le loyer ne bouge pas.
 4. **Utiliser les salles toute la journée** (matin pour étudiants et chômeurs, soir, week-end) : le loyer est le même, avec plus de groupes.
+
+## 8. Analyse de VOS prix actuels (remplace les sections 1 à 7 comme base de travail)
+
+Vos prix : A1 et A2 = 60 h à 700 DT chacun · B1 et B2 = 100 h à 850 DT chacun.
+Les sections 1 à 7 ont été écrites avant de connaître ces prix ; on garde vos prix publics comme base.
+
+Hypothèses : prof 25 DT/h, 24 h de cours par groupe et par mois, livres ≈ 25 DT par niveau, loyer 3 000 DT + pub ≈ 1 200 DT par mois.
+
+### Face au marché (niveau complet)
+
+| | Al Mozon | Minerva | Tandem | Goethe |
+|---|---|---|---|---|
+| A1 complet | 700 DT / 60 h = **11,7 DT/h** | 700 DT / 88 h = 8 DT/h | 840 DT / 80 h (livres inclus) = 10,5 DT/h | ≈ 900 DT et plus |
+| B1 complet | 850 DT / 100 h = **8,5 DT/h** | 960 DT / 108 h = 8,9 DT/h | 960 DT / 90 h = 10,7 DT/h | ≈ 1 200 DT et plus |
+
+- **B1 et B2 : vous êtes déjà le moins cher du marché à l'heure.** « 100 heures » est un argument fort à mettre en avant.
+- **A1 et A2 : le prix total est dans le marché, mais 60 h, c'est peu.** Un client qui compare les heures vous trouve cher.
+
+### Rentabilité (élèves actifs nécessaires pour payer loyer + pub)
+
+| Prix appliqué | DT/h | Groupes de 6 | Groupes de 8 |
+|---|---|---|---|
+| A1/A2 à 700 DT | 11,7 | 25 élèves | 22 |
+| **A1/A2 à 525 DT (−25 %)** | 8,75 | **42** | **34** |
+| B1/B2 à 850 DT | 8,5 | 43 | 34 |
+| **B1/B2 à 637 DT (−25 %)** ⚠️ | 6,4 | **89** | **58** |
+| B1/B2 à 765 DT (−10 %) | 7,65 | 54 | 41 |
+
+⚠️ **La remise de 25 % sur B1 et B2 est dangereuse** : elle double le nombre d'élèves nécessaire pour couvrir le loyer.
+
+### Recommandation
+1. **Garder les prix publics à 700 et 850 DT.**
+2. **Remise de 25 % seulement sur A1 et A2** (700 → 525 DT), avec une date limite. Elle sert à faire entrer les débutants : à 8,75 DT/h, vous êtes dans le marché.
+3. **B1 et B2 restent à 850 DT, sans remise.** Si le client hésite, au lieu de baisser le prix, ajoutez en bonus l'**accompagnement candidature** (CV et lettre en allemand, simulation d'entretien), qui coûte environ 75 DT de prof. Remise maximale : −10 %.
+4. **Pack Ausbildung, de zéro au B1 (220 h)** : A1 et A2 à 525 DT + B1 à 850 DT + accompagnement candidature = **1 920 DT, soit 6 × 320 DT par mois**.
+5. **Pack A1 Visa** (A1 + prépa examen 20 h) : **690 DT**.
+6. **Pubs et textes Ads** : préciser « −25 % sur A1 et A2 » au lieu de « remise de 25 % » tout court, pour éviter qu'un client B1 la réclame.
+
+### Message tarifs WhatsApp (version proposée)
+
+```
+🇩🇪 *Formation en Allemand – AL MOZON ACADEMY × Mikaels Institut*
+
+🎁 *−25 % sur A1 et A2* jusqu'au 31 janvier
+
+🔹 A1 : 60 h – ~700 DT~ → *525 DT*
+🔹 A2 : 60 h – ~700 DT~ → *525 DT*
+🔹 B1 : 100 h – *850 DT*
+🔹 B2 : 100 h – *850 DT*
+
+⭐ *Pack Ausbildung* (de zéro au B1, 220 h) : *320 DT/mois* sur 6 mois
+   + CV et lettre de motivation en allemand + préparation à l'entretien
+
+✅ Centre homologué par l'État · diplôme homologué
+📍 Présentiel à Radès · 💻 En ligne partout en Tunisie
+🕒 Horaires selon ta disponibilité
+🎯 Test de niveau gratuit
+
+📞 Nkallmouk 5 minutes bech nfasrulek kol chay ? Ab3ath esmek w niveau mte3ek 👇
+```
