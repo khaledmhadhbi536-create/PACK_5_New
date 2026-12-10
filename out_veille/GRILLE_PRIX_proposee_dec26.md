@@ -27,7 +27,7 @@ Face aux concurrents : Minerva 350 DT pour 44 h, Tandem 390 + 60 DT pour 40 h, G
 
 | Pack | Pour qui | Contenu | Prix séparé | **Prix pack** |
 |---|---|---|---|---|
-| **Pack A1 Visa** | Regroupement familial (P5) | A1.1 + A1.2 + prépa examen A1 | 920 DT | **690 DT** (ou 3 × 230 DT) |
+| **Pack A1 Visa** | Regroupement familial (P5) | A1.1 + A1.2 + prépa examen A1 | 920 DT | **750 DT** (ou 3 × 250 DT) |
 | **Pack Ausbildung B1** ⭐ recommandé | Ausbildung, métiers, santé (P1, P2, P7) | A1.1 → B1.2 (6 sous-niveaux, 288 h) + prépa examen B1 + **accompagnement candidature** (CV et lettre en allemand, simulation d'entretien) | 2 530 DT | **1 980 DT** (ou 6 × 330 DT) |
 | **Pack B2 Pro** | IT, Chancenkarte, études (P3, P4) | A1.1 → B2.2 (8 sous-niveaux) + prépa examen B2 + accompagnement candidature | 3 370 DT | **2 690 DT** (ou 8 × 336 DT) |
 
@@ -63,6 +63,30 @@ Face aux concurrents : Tandem 320 DT pour 30 h, British Council 640 DT pour 36 h
 
 ## 5. Avant de valider
 
-- [NEED] **Coût prof par heure, loyer et taille de groupe.** Repère : un groupe de 6 en A1 à 360 DT rapporte 2 160 DT pour 48 h, soit **45 DT par heure de cours**. Fixer un minimum de 4 à 5 élèves pour ouvrir un groupe.
+- **Coût prof : 25 DT/h.** Voir la section 6 (rentabilité). [NEED] Loyer et coût des livres par élève, pour compléter le calcul.
 - **Tester les prix sur WhatsApp pendant 3 à 4 semaines.** Noter, sur chaque conversation, le prix annoncé, et si la personne s'inscrit ou non (« trop cher », silence…). Avec un taux d'inscription au-dessus de 40 %, il faut monter les prix. Si l'objection « trop cher » revient souvent, il faut retravailler le message avant de toucher au prix.
 - **Appliquer les nouveaux prix uniquement aux nouveaux inscrits.** Les élèves en cours gardent leur prix.
+
+## 6. Rentabilité avec un prof à 25 DT/h
+
+Calcul : recette par heure = nombre d'élèves × (prix ÷ heures). Le prof coûte 25 DT pour chaque heure de cours. Ce calcul compte seulement le salaire du prof : loyer et livres ne sont pas inclus.
+
+| Formule | Recette par élève et par heure | Seuil prof (élèves) | Marge, groupe de 4 | Marge, groupe de 6 | Marge, groupe de 8 |
+|---|---|---|---|---|---|
+| Allemand A1–A2, 360 DT / 48 h | 7,50 DT | 3,3 → **4** | 240 DT (17 %) | **960 DT (44 %)** | 1 680 DT (58 %) |
+| Allemand B1–B2, 420 DT / 48 h | 8,75 DT | 2,9 → **3** | 480 DT (29 %) | **1 320 DT (52 %)** | 2 160 DT (64 %) |
+| Allemand en ligne A, 320 DT / 48 h | 6,67 DT | 3,75 → **4** | 80 DT (6 %) | 720 DT (38 %) | 1 360 DT (53 %) |
+| Prépa examen A1/A2, 200 DT / 20 h | 10 DT | 2,5 → **3** | 300 DT (38 %) | 700 DT (58 %) | 1 100 DT (69 %) |
+| Italien 3 mois, 450 DT / 72 h | 6,25 DT | 4 → **5** | 0 DT | **900 DT (33 %)** | 1 800 DT (50 %) |
+| Anglais, 280 DT / 30 h | 9,33 DT | 2,7 → **3** | 370 DT (33 %) | 930 DT (55 %) | 1 490 DT (66 %) |
+| Pack A1 Visa, 750 DT / 116 h | 6,47 DT | 3,9 → **4** | 100 DT (3 %) | 1 600 DT (36 %) | 3 100 DT (52 %) |
+
+- **Accompagnement Ausbildung** : environ 3 h individuelles par élève, soit 75 DT par élève. Sur le Pack Ausbildung B1, cela reste rentable à partir d'un groupe de 5.
+- **Coût d'acquisition (pub)** : 0,26 $ par conversation, environ 0,80 DT. Avec 1 inscription pour 10 conversations, cela fait **environ 8 DT par élève**, ce qui est négligeable face à la marge.
+
+### Règles d'ouverture des groupes
+- **Minimum pour ouvrir** : 5 élèves en A1–A2 et en italien, 4 en B1–B2, en préparation examen et en anglais. Le groupe idéal compte 6 à 8 élèves.
+- **Groupe trop petit (2–3 élèves)** :
+  - le fusionner avec la classe en ligne (même niveau, même horaire) ;
+  - sinon, le passer en **semi-privé à 30 DT/h par personne**.
+- **Cours particulier** : **45 DT/h** en salle et **40 DT/h** en ligne, soit une marge de 15 à 20 DT par heure.
