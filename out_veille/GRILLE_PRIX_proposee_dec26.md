@@ -193,3 +193,21 @@ Hypothèses : prof 25 DT/h, 24 h de cours par groupe et par mois, livres ≈ 25 
 
 📞 Nkallmouk 5 minutes bech nfasrulek kol chay ? Ab3ath esmek w niveau mte3ek 👇
 ```
+
+## 9. Combien d'élèves pour que le centre soit rentable
+
+Prix appliqués : A1/A2 à 525 DT (avec −25 %), B1/B2 à 850 DT. Mélange supposé : 60 % A1/A2 et 40 % B1/B2.
+Un élève reste en moyenne environ 3,2 mois (A1/A2 = 2,5 mois, B1/B2 = 4,2 mois, à 24 h de cours par mois).
+Charges : prof 25 DT/h, livres ≈ 25 DT par niveau, loyer 3 000 DT, pub ≈ 1 200 DT par mois.
+
+| Objectif | Groupes de 6 : élèves actifs | Groupes de 6 : nouveaux par mois | Groupes de 8 : élèves actifs | Groupes de 8 : nouveaux par mois |
+|---|---|---|---|---|
+| Couvrir le loyer seul | 30 (5 groupes) | 10 | 24 (3 groupes) | 8 |
+| **Rentable (loyer + pub couverts)** | **42 (7 groupes)** | **13** | **34 (4 à 5 groupes)** | **11** |
+| 3 000 DT de bénéfice net / mois | 73 (12 groupes) | 23 | 58 (7 groupes) | 18 |
+| 5 000 DT de bénéfice net / mois | 93 (15 à 16 groupes) | 29 | 74 (9 groupes) | 23 |
+
+- Les « élèves actifs » sont ceux qui suivent un cours en même temps dans le mois. Les « nouveaux par mois » sont les inscriptions à trouver chaque mois pour garder ce niveau.
+- **Côté pub** : il faut environ 13 inscriptions par mois. Si 1 conversation WhatsApp sur 10 s'inscrit, cela fait 130 conversations par mois. À 0,26 $ la conversation, cela coûte environ 35 $, donc le budget pub actuel suffit largement. Le vrai travail est de **transformer les conversations en inscriptions** (appel rapide, relance).
+- **Ce qui réduit le plus le seuil** : passer de groupes de 6 à des groupes de 8 (34 élèves au lieu de 42) et garder les élèves d'un niveau à l'autre (A1 → A2 → B1 grâce aux packs).
+- [NEED] Autres charges (secrétariat, électricité, internet, CNSS…) : à ajouter, elles relèvent le seuil d'environ 1 élève actif par tranche de 100 à 125 DT de charges mensuelles.
