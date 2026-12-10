@@ -90,3 +90,46 @@ Calcul : recette par heure = nombre d'élèves × (prix ÷ heures). Le prof coû
   - le fusionner avec la classe en ligne (même niveau, même horaire) ;
   - sinon, le passer en **semi-privé à 30 DT/h par personne**.
 - **Cours particulier** : **45 DT/h** en salle et **40 DT/h** en ligne, soit une marge de 15 à 20 DT par heure.
+
+## 7. Avec le loyer de 3 000 DT/mois : grille finale ajustée
+
+Hypothèses : prof 25 DT/h, livres ≈ 25 DT par élève et par sous-niveau [NEED : à confirmer], pub ≈ 1 200 DT/mois (≈ 13 $/jour), sous-niveau allemand de 48 h sur 2 mois.
+
+### Seuil de rentabilité (élèves actifs en allemand A1–A2)
+
+| Prix A1–A2 | Groupes de 6 | Groupes de 7 | Groupes de 8 |
+|---|---|---|---|
+| 360 DT, loyer seul | 44 élèves | 37 | 32 |
+| 360 DT, loyer + pub | 62 élèves | 51 | 45 |
+| **390 DT, loyer + pub** | **51 élèves** | **43** | **39** |
+
+À 360 DT, il faut trop d'élèves pour couvrir les charges. **La grille finale monte légèrement les prix**, tout en restant moins chère que Tandem (390 DT + 60 DT de livres, pour 40 h).
+
+### Grille finale (remplace les prix des sections 1 à 3)
+
+| Formule | Prix barré | **Prix final** | En ligne |
+|---|---|---|---|
+| Allemand A1.1 → A2.2 (48 h, tout compris) | 520 DT | **390 DT (−25 %)** | 350 DT |
+| Allemand B1.1 → B2.2 (48 h) | 600 DT | **450 DT (−25 %)** | 410 DT |
+| Pack A1 Visa (A1 + prépa examen) | 980 DT | **795 DT** (3 × 265 DT) | |
+| **Pack Ausbildung B1** ⭐ | 2 710 DT | **2 160 DT** (6 × 360 DT/mois) | |
+| Pack B2 Pro | 3 610 DT | **2 880 DT** (8 × 360 DT/mois) | |
+| Italien, formation 3 mois (72 h) | — | **480 DT** (3 × 160 DT) | 420 DT |
+| Anglais, sous-niveau 30 h | — | **300 DT** | 260 DT |
+| Prépa examen A1/A2 · B1/B2 | — | 200 · 250 DT | |
+
+Sur WhatsApp, le message est simple : **« 360 DT par mois, de zéro au B1, avec ton dossier Ausbildung »**.
+
+### Bénéfice mensuel estimé (grille finale, après prof, livres, loyer et pub)
+
+| Situation | Élèves actifs | Bénéfice net / mois |
+|---|---|---|
+| Démarrage : 4 groupes A + 2 groupes B de 7, 1 italien de 6, 1 anglais de 6 | 54 | **≈ 1 100 DT** |
+| Même situation aux anciens prix (360 / 420) | 54 | ≈ 350 DT |
+| Croisière : 6 groupes A + 3 groupes B de 8, 2 italien de 7, 1 anglais de 7 | 93 | **≈ 5 850 DT** |
+
+### Leviers, par ordre d'impact
+1. **Remplir les groupes à 8** plutôt qu'à 6 : environ +365 DT par groupe et par mois.
+2. **Vendre des packs** (mensualités) plutôt que des sous-niveaux : l'élève reste 6 à 8 mois au lieu de 2, et il n'y a pas de nouvelle pub à payer pour le retenir.
+3. **Plus de classes en ligne** : elles n'occupent pas de salle, donc le loyer ne bouge pas.
+4. **Utiliser les salles toute la journée** (matin pour étudiants et chômeurs, soir, week-end) : le loyer est le même, avec plus de groupes.
