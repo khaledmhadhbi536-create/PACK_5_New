@@ -36,7 +36,7 @@ const WIN: Win[] = [
 	// le portail s'ouvre, puis 3 s d'ambiance : les élèves dans le jardin
 	{a: 15.75, b: 20.0, clips: [
 		{at: 15.75, src: 'entree', trim: 9.6, label: 'أهلا بيك'},
-		{at: 17.0, src: 'entree', trim: 14.2}, // TEMP : jardin, à remplacer par 'eleves' quand le clip arrive
+		{at: 17.0, src: 'eleves', trim: 0.4, pos: '50% 55%'}, // les élèves devant l'entrée
 	]},
 	// la carte du monde puis la villa, en continu : cache aussi les logos ösd/ECL incrustés dans la vidéo de Ghada (≈ 29 → 31,8 s)
 	{a: 23.0, b: 30.1, profZoom: 1.38, clips: [
