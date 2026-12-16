@@ -25,7 +25,7 @@ const CTA = 3.4;
 export const PROFS_V2_DUR = s(VOICE_END + CTA);
 
 type Clip = {at: number; src: string; trim: number; pos?: string; zoom?: number; label?: string; latin?: boolean};
-type Win = {a: number; b: number; clips: Clip[]};
+type Win = {a: number; b: number; clips: Clip[]; profZoom?: number};
 /** V2 : plus de plein écran. Chaque plan du centre = écran partagé, le centre EN HAUT, le prof reste visible EN BAS. */
 const WIN: Win[] = [
 	{a: 8.45, b: 12.5, clips: [
@@ -34,8 +34,11 @@ const WIN: Win[] = [
 		{at: 11.2, src: 'entree', trim: 4.6, pos: '50% 0%', label: 'Al Mozon Academy', latin: true}, // l'enseigne
 	]},
 	{a: 15.75, b: 18.2, clips: [{at: 15.75, src: 'entree', trim: 9.6, label: 'أهلا بيك'}]}, // le portail s'ouvre
-	{a: 26.4, b: 28.6, clips: [{at: 26.4, src: 'carte', trim: 13, pos: '50% 50%', zoom: 1.15}]}, // la carte du monde
-	{a: 30.4, b: 33.5, clips: [{at: 30.4, src: 'entree', trim: 15.8, pos: '50% 60%'}]}, // la villa
+	// la carte du monde puis la villa, en continu : cache aussi les logos ösd/ECL incrustés dans la vidéo de Ghada (≈ 29 → 31,8 s)
+	{a: 26.4, b: 33.5, profZoom: 1.38, clips: [
+		{at: 26.4, src: 'carte', trim: 13, pos: '50% 50%', zoom: 1.15},
+		{at: 30.4, src: 'entree', trim: 15.8, pos: '50% 60%'},
+	]},
 ];
 
 const IN = 8;
@@ -45,6 +48,8 @@ const easeI = (x: number) => interpolate(x, [0, 1], [0, 1], {easing: M.ease.in, 
 /** 0 → 1 → 0 autour d'une fenêtre [a, b] (images) : entrée en IN images, sortie plus rapide en OUT. */
 const env = (f: number, a: number, b: number) => (f < a || f > b ? 0 : Math.min(easeO((f - a) / IN), 1 - easeI((f - (b - OUT)) / OUT)));
 const splitAt = (f: number) => Math.max(0, ...WIN.map((w) => env(f, s(w.a), s(w.b))));
+/** Zoom du prof dans la moitié basse (centré sur le visage) quand la fenêtre le demande. */
+const profZoomAt = (f: number) => 1 + Math.max(0, ...WIN.map((w) => (w.profZoom ? (w.profZoom - 1) * env(f, s(w.a), s(w.b)) : 0)));
 
 // ------------------------------------------------ les profs (image seule, la voix est à part)
 const Prof: React.FC = () => {
@@ -55,10 +60,10 @@ const Prof: React.FC = () => {
 	const y0 = vertical ? 50 : 61;
 	const zied = f < s(Z_END);
 	const pos = `50% ${y0 - sp * (vertical ? (zied ? 44 : 5) : zied ? 53 : 18)}%`;
-	const push = 1.02 + (f % 300) * 0.00012;
+	const push = (1.02 + (f % 300) * 0.00012) * profZoomAt(f);
 	const vid = (src: string, from: number, dur: number, srcStart: number) => (
 		<Sequence from={from} durationInFrames={dur}>
-			<OffthreadVideo src={staticFile(`mozon/profs/${src}.mp4`)} muted trimBefore={s(srcStart)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transform: `scale(${push})`}} />
+			<OffthreadVideo src={staticFile(`mozon/profs/${src}.mp4`)} muted trimBefore={s(srcStart)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transform: `scale(${push})`, transformOrigin: '50% 35%'}} />
 		</Sequence>
 	);
 	return (
