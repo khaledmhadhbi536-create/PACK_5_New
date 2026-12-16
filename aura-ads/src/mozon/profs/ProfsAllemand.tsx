@@ -49,9 +49,9 @@ const Prof: React.FC = () => {
 	const {H, vertical} = useLay();
 	const sp = splitAt(f);
 	const boxH = H - sp * (H / 2);
-	const y0 = vertical ? 50 : 30;
+	const y0 = vertical ? 50 : 61;
 	const zied = f < s(Z_END);
-	const pos = `50% ${y0 - sp * (vertical ? (zied ? 44 : 28) : zied ? 22 : 12)}%`;
+	const pos = `50% ${y0 - sp * (vertical ? (zied ? 44 : 28) : zied ? 53 : 43)}%`;
 	const push = 1.02 + (f % 300) * 0.00012;
 	const vid = (src: string, from: number, dur: number, srcStart: number) => (
 		<Sequence from={from} durationInFrames={dur}>
@@ -140,7 +140,7 @@ const Chips: React.FC<{at: number; until: number; items: {t: string; icon?: Para
 	if (f < A || f > B) return null;
 	const out = easeI((f - (B - OUT)) / OUT);
 	return (
-		<div style={{position: 'absolute', left: 0, right: 0, top: vertical ? 1040 : H - 330, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18, opacity: 1 - out, transform: `translateY(${out * 40}px)`}}>
+		<div style={{position: 'absolute', left: 0, right: 0, top: vertical ? 1040 : 560, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18, opacity: 1 - out, transform: `translateY(${out * 40}px)`}}>
 			{items.map((it, i) => (
 				<Chip key={i} at={A + i * 5} icon={it.icon} text={it.t} size={50} latin={it.latin} bg={it.bg} color={it.color} from={i % 2 ? 'left' : 'right'} />
 			))}
@@ -158,7 +158,7 @@ const Steps: React.FC<{at: number; until: number}> = ({at, until}) => {
 	const out = easeI((f - (B - OUT)) / OUT);
 	const L = ['A1', 'A2', 'B1', 'B2'];
 	return (
-		<div dir="ltr" style={{position: 'absolute', left: 0, right: 0, top: vertical ? 1070 : H - 300, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 14, opacity: 1 - out}}>
+		<div dir="ltr" style={{position: 'absolute', left: 0, right: 0, top: vertical ? 1070 : 580, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 14, opacity: 1 - out}}>
 			{L.map((l, i) => {
 				const p = spring({frame: f - A - i * 5, fps: FPS, config: M.spring.bouncy});
 				const lit = f - A > i * 5 + 6;
@@ -182,7 +182,7 @@ const WaNumber: React.FC = () => {
 	const p = spring({frame: f - A, fps: FPS, config: M.spring.bouncy});
 	const parts: [string, number][] = [['99', 39.55], ['008', 40.1], ['008', 41.05]];
 	return (
-		<div style={{position: 'absolute', left: 0, right: 0, top: vertical ? 1050 : H - 300, display: 'flex', justifyContent: 'center', opacity: Math.min(1, p * 1.6), transform: `translateY(${(1 - p) * 60}px) scale(${(0.8 + 0.2 * p) * (1 + Math.sin((f - A) / 8) * 0.02)})`}}>
+		<div style={{position: 'absolute', left: 0, right: 0, top: vertical ? 1050 : 560, display: 'flex', justifyContent: 'center', opacity: Math.min(1, p * 1.6), transform: `translateY(${(1 - p) * 60}px) scale(${(0.8 + 0.2 * p) * (1 + Math.sin((f - A) / 8) * 0.02)})`}}>
 			<div dir="ltr" style={{display: 'flex', alignItems: 'center', gap: 22, background: '#25D366', color: M.white, borderRadius: 999, padding: '16px 46px 18px 32px', border: `6px solid ${M.white}`, boxShadow: '0 18px 40px rgba(0,0,0,0.4)'}}>
 				<Icon k="wa" size={92} color={M.white} />
 				{parts.map(([t, at], i) => {
@@ -226,7 +226,7 @@ const Film: React.FC = () => {
 			<Chips at={18.6} until={20.3} items={[{t: 'تخدم', icon: 'folder'}, {t: 'تقرا', icon: 'book'}]} />
 			<Chips at={23.9} until={26.3} items={[{t: 'Al Mozon Academy · رادس', icon: 'pin'}]} />
 			<Sequence from={s(33.85)} durationInFrames={s(36.4) - s(33.85)}>
-				<Stamp at={0} text="Réserve ta place" y={vertical ? 1040 : H - 330} size={62} icon="check" />
+				<Stamp at={0} text="Réserve ta place" y={vertical ? 1040 : 560} size={62} icon="check" />
 			</Sequence>
 			<Chips at={36.5} until={38.5} items={[{t: 'Test de niveau gratuit', icon: 'check', latin: true, bg: M.orange, color: M.white}, {t: 'Formulaire sur notre page', icon: 'doc', latin: true}]} />
 			<WaNumber />
