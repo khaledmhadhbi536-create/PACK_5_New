@@ -24,12 +24,12 @@ const VOICE_END = 41.95; // fin du 2e morceau Ghada (source 36,32 → 44,37)
 const CTA = 3.4;
 export const PROFS_DUR = s(VOICE_END + CTA);
 
-type Ev = {k: 'split' | 'full'; a: number; b: number; src: string; trim: number; pos?: string; zoom?: number};
+type Ev = {k: 'split' | 'full'; a: number; b: number; src: string; trim: number; pos?: string; zoom?: number; label?: string; latin?: boolean};
 const EV: Ev[] = [
 	{k: 'split', a: 8.45, b: 10.1, src: 'carte', trim: 1.5, pos: '50% 40%', zoom: 1.55}, // « tu rêves de l'Allemagne »
-	{k: 'full', a: 10.12, b: 11.2, src: 'rue', trim: 0.6}, // « ici, chez Al Mozon »
-	{k: 'full', a: 11.2, b: 12.5, src: 'entree', trim: 4.6, pos: '50% 0%'}, // l'enseigne
-	{k: 'full', a: 15.75, b: 18.2, src: 'entree', trim: 9.6}, // le portail s'ouvre
+	{k: 'full', a: 10.12, b: 11.2, src: 'rue', trim: 0.6, label: 'رادس'}, // « ici, chez Al Mozon »
+	{k: 'full', a: 11.2, b: 12.5, src: 'entree', trim: 4.6, pos: '50% 0%', label: 'Al Mozon Academy', latin: true}, // l'enseigne
+	{k: 'full', a: 15.75, b: 18.2, src: 'entree', trim: 9.6, label: 'أهلا بيك'}, // le portail s'ouvre
 	{k: 'full', a: 20.25, b: 21.4, src: 'entree', trim: 13.4}, // on entre → Ghada
 	{k: 'split', a: 26.4, b: 28.6, src: 'carte', trim: 13, pos: '50% 50%', zoom: 1.15}, // la carte du monde
 	{k: 'split', a: 30.4, b: 33.5, src: 'entree', trim: 15.8, pos: '50% 60%'}, // la villa
@@ -50,7 +50,8 @@ const Prof: React.FC = () => {
 	const sp = splitAt(f);
 	const boxH = H - sp * (H / 2);
 	const y0 = vertical ? 50 : 30;
-	const pos = `50% ${y0 - sp * (vertical ? 28 : 12)}%`;
+	const zied = f < s(Z_END);
+	const pos = `50% ${y0 - sp * (vertical ? (zied ? 44 : 28) : zied ? 22 : 12)}%`;
 	const push = 1.02 + (f % 300) * 0.00012;
 	const vid = (src: string, from: number, dur: number, srcStart: number) => (
 		<Sequence from={from} durationInFrames={dur}>
@@ -104,6 +105,11 @@ const FullB: React.FC<{e: Ev}> = ({e}) => {
 			<div style={{position: 'absolute', left: (W - cw) / 2, top: cy - ch / 2, width: cw, height: ch, borderRadius: 34, overflow: 'hidden', border: `6px solid ${M.white}`, boxShadow: '0 30px 70px rgba(0,0,0,0.5)', transform: `translateY(${(1 - sp) * 90}px) scale(${(0.86 + 0.14 * sp) * (1 + Math.sin(lf / 20) * 0.006)}) rotate(${(1 - sp) * -3}deg)`}}>
 				<Broll src={e.src} trim={e.trim} pos={e.pos} zoom={e.zoom ?? 1.04} />
 			</div>
+			{e.label ? (
+				<div style={{position: 'absolute', left: 0, right: 0, top: cy + ch / 2 + 40, display: 'flex', justifyContent: 'center'}}>
+					<Chip at={4} icon="pin" text={e.label} size={56} latin={e.latin} bg={M.orange} color={M.white} />
+				</div>
+			) : null}
 		</AbsoluteFill>
 	);
 };
