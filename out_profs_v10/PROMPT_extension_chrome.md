@@ -7,25 +7,20 @@ Avant : télécharge sur ton PC les 2 vidéos V10 :
 ---
 
 Tu es media buyer Meta. Je suis dans Ads Manager, sur le compte publicitaire d'Al Mozon Academy (PAS le compte 1445151084263573 : ne l'utilise jamais).
-On ajoute de nouveaux ensembles de publicités dans la campagne existante « Al Mozon ABO test ». Ne touche à aucun ensemble ni à aucune publicité qui existe déjà, ne modifie pas le budget de la campagne.
+On ajoute UN nouvel ensemble de publicités dans la campagne existante « Al Mozon ABO test ». Ne touche à aucun ensemble ni à aucune publicité qui existe déjà, ne modifie pas le budget de la campagne.
 Avant chaque étape importante, dis-moi ce que tu vas faire. NE PUBLIE RIEN sans mon accord : à la fin, montre-moi un récapitulatif et attends que j'écrive « publie ».
 
 1. Ouvre la campagne « Al Mozon ABO test ». Vérifie qu'elle est bien en ABO (budget au niveau des ensembles, pas de budget de campagne Advantage+). Si ce n'est pas le cas, arrête-toi et préviens-moi.
 
-2. Crée l'ensemble 1 : « V10 2 profs | Présentiel | Radès 30 km »
+2. Crée UN SEUL ensemble : « V10 2 profs | Tunisie | présentiel + en ligne »
    - Si un ensemble Messages WhatsApp existe déjà dans la campagne, duplique celui qui a le coût par résultat le plus bas, puis supprime toutes les publicités de la copie. Sinon, crée-le.
    - Objectif de performance : maximiser le nombre de conversations. Destination : WhatsApp, numéro 99 008 008.
-   - Budget journalier : 5 $.
-   - Lieu : Radès, Tunisie, rayon 30 km (personnes qui vivent ou se trouvent récemment dans ce lieu).
+   - Budget journalier : 7 $.
+   - Lieu : Tunisie entière (le présentiel à Radès ET les cours en ligne sont annoncés dans le texte).
    - Âge : 19-45 ans. Tous genres. Aucun centre d'intérêt (audience large).
    - Placements : Advantage+.
 
-3. Crée l'ensemble 2 : « V10 2 profs | En ligne | Tunisie hors Grand Tunis »
-   - Duplique l'ensemble 1.
-   - Lieu : Tunisie entière, en EXCLUANT les gouvernorats de Tunis, Ariana, Ben Arous et La Manouba.
-   - Budget journalier : 5 $. Tout le reste identique.
-
-4. Publicité, la même dans les 2 ensembles, nom « V10 2 profs allemand 6 langues » :
+3. Publicité unique dans cet ensemble, nom « V10 2 profs allemand 6 langues » :
    - Identité : page Facebook Al Mozon ET compte Instagram Al Mozon.
    - Format : vidéo unique. Importe `almozon_profs_allemand_v10_4x5.mp4` pour le fil, puis « Personnaliser par placement » pour mettre `almozon_profs_allemand_v10_9x16.mp4` sur les Stories et les Reels.
    - Désactive les améliorations créatives automatiques (musique ajoutée, texte ajouté, recadrage, etc.).
@@ -55,6 +50,6 @@ Avant chaque étape importante, dis-moi ce que tu vas faire. NE PUBLIE RIEN sans
    - Bouton : Envoyer un message (WhatsApp).
    - Message d'accueil WhatsApp : « Salam 👋 Tu veux apprendre l'allemand pour l'Ausbildung, le travail ou le regroupement familial ? Présentiel à Radès ou en ligne ? »
 
-5. Vérifie : aucune erreur ni avertissement bloquant, les 2 nouveaux ensembles sont à 5 $/jour, ils ne contiennent que la pub V10, et les anciens ensembles de la campagne n'ont pas été modifiés.
+4. Vérifie : aucune erreur ni avertissement bloquant, le nouvel ensemble est à 7 $/jour, il ne contient que la pub V10, et les anciens ensembles de la campagne n'ont pas été modifiés.
 
-6. Montre-moi le récapitulatif complet (campagne, 2 nouveaux ensembles, budgets, lieux, âge, pub, vidéos par placement, textes) et ATTENDS que j'écrive « publie » avant de cliquer sur Publier.
+5. Montre-moi le récapitulatif complet (campagne, nouvel ensemble, budgets, lieux, âge, pub, vidéos par placement, textes) et ATTENDS que j'écrive « publie » avant de cliquer sur Publier.
