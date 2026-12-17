@@ -31,6 +31,7 @@ import {PROFS_V3_VIDEOS, ProfsV3Video} from './mozon/profs/ProfsAllemandV3';
 import {PROFS_V4_VIDEOS, ProfsV4Video} from './mozon/profs/ProfsAllemandV4';
 import {PROFS_V6_VIDEOS, ProfsV6Video} from './mozon/profs/ProfsAllemandV6';
 import {PROFS_V7_VIDEOS, ProfsV7Video} from './mozon/profs/ProfsAllemandV7';
+import {PROFS_V8_VIDEOS, ProfsV8Video} from './mozon/profs/ProfsAllemandV8';
 import {MOZON_STATICS, MozonStatic} from './mozon/StaticsMozon';
 import {MOZON_STATICS2, MozonStatic2} from './mozon/StaticsMozon2';
 import {MOZON_STATICS3, MozonStatic3} from './mozon/StaticsMozon3';
@@ -173,6 +174,11 @@ export const Root: React.FC = () => (
 		<Folder name="AlMozon-Italien">
 			{ITALIEN_STILLS.map((s) => (
 				<Composition key={s.id} id={s.id} component={s.C} durationInFrames={1} fps={FPS} width={1080} height={1920} />
+			))}
+		</Folder>
+		<Folder name="AlMozon-Profs-Allemand-V8">
+			{PROFS_V8_VIDEOS.map((v) => (
+				<Composition key={v.id} id={v.id} component={ProfsV8Video} durationInFrames={v.dur} fps={FPS} width={stageFor(v.fmt).W} height={stageFor(v.fmt).H} defaultProps={{id: v.id}} />
 			))}
 		</Folder>
 		<Folder name="AlMozon-Profs-Allemand-V7">
