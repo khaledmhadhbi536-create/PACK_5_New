@@ -1,7 +1,7 @@
 import React from 'react';
 
 /** Drapeaux dessinés en SVG (rapport 3:2). Aucun logo ni texte de marque. */
-export type FlagK = 'es' | 'de' | 'gb' | 'fr' | 'cn' | 'ru' | 'tr';
+export type FlagK = 'es' | 'de' | 'gb' | 'fr' | 'cn' | 'ru' | 'tr' | 'it';
 
 const star = (cx: number, cy: number, r: number, rot = 0) => {
 	const pts: string[] = [];
@@ -48,6 +48,14 @@ export const Flag: React.FC<{k: FlagK; w: number; wave?: number}> = ({k, w, wave
 						<rect width={20} height={40} fill="#002395" />
 						<rect x={20} width={20} height={40} fill="#fff" />
 						<rect x={40} width={20} height={40} fill="#ED2939" />
+					</>
+				);
+			case 'it':
+				return (
+					<>
+						<rect width={20} height={40} fill="#009246" />
+						<rect x={20} width={20} height={40} fill="#fff" />
+						<rect x={40} width={20} height={40} fill="#CE2B37" />
 					</>
 				);
 			case 'cn':
