@@ -9,7 +9,7 @@ import {M} from '../themeMozon';
 
 /**
  * Al Mozon × Mikaels · « Session de janvier · Chinois » · V4.
- * V4 : son du micro, séquence par séquence (calé par corrélation sur le son caméra). Fait : accroche = 2e prise du micro (29,275 s dans le fichier micro ↔ 4,3 s de MVI_9256).
+ * V4 : son du micro, séquence par séquence (calé par corrélation sur le son caméra). Fait : accroche = 2e prise du micro (29,275 s du fichier micro ↔ 4,3 s de MVI_9256) ; séquence 3 « De zéro… HSK » = micro 18.mp3 à 160,655 s ↔ 1,4 s de MVI_9303.
  * V3 (demande client) : la séquence de classe à 11 s = début de MVI_9297 (0 → 11,4 s, son d'origine) : la prof fait cours, finit sur son rire.
  * V2 (demande client) : classe = son d'origine sans écho ; 11,5 s d'ambiance de la salle avec les élèves (MVI_9297 23,5 → 35,0),
  * puis 3,6 s où elle fait compter les élèves (4,6 → 8,2), coupé quand elle commence à rire ; porte : on commence quand elle parle
