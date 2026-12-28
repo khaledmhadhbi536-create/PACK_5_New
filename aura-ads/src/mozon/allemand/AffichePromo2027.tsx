@@ -9,7 +9,7 @@ import {M} from '../themeMozon';
  * Affiche « PROMO 2027 » · allemand · Al Mozon × Mikaels (Radès). 4:5 (WhatsApp / fil) et 9:16 (Stories / statut).
  * Infos client (28/12/2026) : démarrage 4 janvier 2027 ; A1 complet (A1.1 + A1.2, 60 h) 500 DT au lieu de 700 ;
  * A2 complet (A2.1 + A2.2, 60 h) 500 au lieu de 700 ; B1 (B1.1 + B1.2) et B2 (B2.1 + B2.2), 100 h, 700 au lieu de 850 ; offre limitée.
- * Horaires : accéléré lun → ven 14h-17h ; soir A ven, dim, lun 18h-21h ; soir B mar, jeu, dim 18h30-21h30 ; week-end sam & dim 9h-13h.
+ * Horaires : accéléré lun → ven 14h-17h ; soir A ven, dim, lun 18h-21h ; soir B mar, jeu, dim 18h30-21h30 ; week-end : samedi (horaire pas encore fixé, case laissée vide) et dimanche 9h-13h.
  * Choc visuel : étoile « −200 DT », prix barrés en rouge, « 2027 » géant.
  */
 
@@ -52,14 +52,30 @@ const Price: React.FC<{lvl: string; sub: string[]; old: number; now: number; v: 
 	</div>
 );
 
-const Slot: React.FC<{n: string; name: string; days: string; hours: string; v: boolean; hot?: boolean}> = ({n, name, days, hours, v, hot}) => (
+/** rows : un horaire par jour (une case vide = horaire pas encore fixé). */
+const Slot: React.FC<{n: string; name: string; days: string; hours?: string; rows?: [string, string][]; v: boolean; hot?: boolean}> = ({n, name, days, hours, rows, v, hot}) => (
 	<div style={{display: 'flex', alignItems: 'center', gap: 16, background: hot ? M.orange : 'rgba(255,255,255,0.96)', color: hot ? M.white : M.ink, borderRadius: 22, padding: v ? '14px 20px' : '9px 16px'}}>
 		<div style={{width: v ? 58 : 48, height: v ? 58 : 48, borderRadius: 14, background: hot ? M.white : M.ink, color: hot ? M.orange : M.white, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: F.latin, fontWeight: 900, fontSize: v ? 34 : 28, flexShrink: 0}}>{n}</div>
 		<div style={{flex: 1, display: 'flex', flexDirection: 'column'}}>
 			<div style={{fontFamily: F.latin, fontWeight: 900, fontSize: v ? 34 : 29, lineHeight: 1.1}}>{name}</div>
 			<div style={{fontFamily: F.latin, fontWeight: 700, fontSize: v ? 25 : 22, opacity: 0.85}}>{days}</div>
 		</div>
-		<div style={{fontFamily: F.latin, fontWeight: 900, fontSize: v ? 34 : 29, whiteSpace: 'nowrap'}}>{hours}</div>
+		{rows ? (
+			<div style={{display: 'flex', flexDirection: 'column', gap: 4}}>
+				{rows.map(([d, h]) => (
+					<div key={d} style={{display: 'flex', alignItems: 'center', justifyContent: 'flex-end', gap: 12}}>
+						<span style={{fontFamily: F.latin, fontWeight: 700, fontSize: v ? 24 : 21, opacity: 0.8}}>{d}</span>
+						{h ? (
+							<span style={{fontFamily: F.latin, fontWeight: 900, fontSize: v ? 30 : 26, whiteSpace: 'nowrap', minWidth: v ? 190 : 165, textAlign: 'right'}}>{h}</span>
+						) : (
+							<span style={{display: 'inline-block', width: v ? 190 : 165, height: v ? 34 : 30, borderRadius: 8, border: '2px dashed rgba(23,19,15,0.35)'}} />
+						)}
+					</div>
+				))}
+			</div>
+		) : (
+			<div style={{fontFamily: F.latin, fontWeight: 900, fontSize: v ? 34 : 29, whiteSpace: 'nowrap'}}>{hours}</div>
+		)}
 	</div>
 );
 
@@ -124,7 +140,7 @@ const Poster: React.FC<{fmt: Fmt}> = ({fmt}) => {
 					<Slot n="1" name="Accéléré" days="Lundi → Vendredi" hours="14h → 17h" v={v} hot />
 					<Slot n="2" name="Soir A" days="Vendredi · Dimanche · Lundi" hours="18h → 21h" v={v} />
 					<Slot n="3" name="Soir B" days="Mardi · Jeudi · Dimanche" hours="18h30 → 21h30" v={v} />
-					<Slot n="4" name="Week-end" days="Samedi · Dimanche" hours="9h → 13h" v={v} />
+					<Slot n="4" name="Week-end" days="Samedi · Dimanche" rows={[["Samedi", ""], ["Dimanche", "9h → 13h"]]} v={v} />
 				</div>
 
 				{/* bas : urgence + WhatsApp */}
