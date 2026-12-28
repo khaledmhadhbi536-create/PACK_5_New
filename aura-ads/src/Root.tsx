@@ -40,6 +40,7 @@ import {CHINOIS_JANV_V2_VIDEOS, ChinoisJanvierV2Video} from './mozon/chinois/Chi
 import {CHINOIS_JANV_V3_VIDEOS, ChinoisJanvierV3Video} from './mozon/chinois/ChinoisJanvierV3';
 import {CHINOIS_JANV_V4_VIDEOS, ChinoisJanvierV4Video} from './mozon/chinois/ChinoisJanvierV4';
 import {ALLEMAND_2027_VIDEOS, Allemand2027Video} from './mozon/allemand/Allemand2027';
+import {AFFICHE_PROMO_2027, AffichePromo2027} from './mozon/allemand/AffichePromo2027';
 import {MOZON_STATICS, MozonStatic} from './mozon/StaticsMozon';
 import {MOZON_STATICS2, MozonStatic2} from './mozon/StaticsMozon2';
 import {MOZON_STATICS3, MozonStatic3} from './mozon/StaticsMozon3';
@@ -182,6 +183,11 @@ export const Root: React.FC = () => (
 		<Folder name="AlMozon-Italien">
 			{ITALIEN_STILLS.map((s) => (
 				<Composition key={s.id} id={s.id} component={s.C} durationInFrames={1} fps={FPS} width={1080} height={1920} />
+			))}
+		</Folder>
+		<Folder name="AlMozon-Affiche-Promo-2027">
+			{AFFICHE_PROMO_2027.map((v) => (
+				<Composition key={v.id} id={v.id} component={AffichePromo2027} durationInFrames={1} fps={FPS} width={v.W} height={v.H} defaultProps={{id: v.id}} />
 			))}
 		</Folder>
 		<Folder name="AlMozon-Allemand-2027">
