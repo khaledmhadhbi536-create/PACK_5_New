@@ -137,7 +137,7 @@ const Poster: React.FC<{fmt: Fmt}> = ({fmt}) => {
 
 				{/* horaires */}
 				<div style={{display: 'flex', flexDirection: 'column', gap: v ? 12 : 8}}>
-					<Slot n="1" name="Accéléré" days="Lundi → Vendredi" hours="14h → 17h" v={v} hot />
+					<Slot n="1" name="Accéléré" days="Lundi · Mardi · Mercredi · Jeudi · Vendredi" hours="14h → 17h" v={v} hot />
 					<Slot n="2" name="Soir A" days="Vendredi · Dimanche · Lundi" hours="18h → 21h" v={v} />
 					<Slot n="3" name="Soir B" days="Mardi · Jeudi · Dimanche" hours="18h30 → 21h30" v={v} />
 					<Slot n="4" name="Week-end" days="Samedi · Dimanche" rows={[["Samedi", ""], ["Dimanche", "9h → 13h"]]} v={v} />
