@@ -8,7 +8,7 @@ import {M} from '../themeMozon';
 /**
  * Affiche « PROMO 2027 » · allemand · Al Mozon × Mikaels (Radès). 4:5 (WhatsApp / fil) et 9:16 (Stories / statut).
  * Infos client (28/12/2026) : démarrage 4 janvier 2027 ; A1 complet (A1.1 + A1.2) 500 DT au lieu de 700 ;
- * A2 complet 500 au lieu de 700 ; B1 / B2 (100 h) 700 au lieu de 850 ; offre limitée.
+ * A2 complet (A2.1 + A2.2) 500 au lieu de 700 ; B1 (B1.1 + B1.2) et B2 (B2.1 + B2.2), 100 h, 700 au lieu de 850 ; offre limitée.
  * Horaires : accéléré lun → ven 14h-17h ; soir A ven, dim, lun 18h-21h ; soir B mar, jeu, dim 18h30-21h30 ; week-end sam & dim 9h-13h.
  * Choc visuel : étoile « −200 DT », prix barrés en rouge, « 2027 » géant.
  */
@@ -34,19 +34,20 @@ const Burst: React.FC<{size: number; children: React.ReactNode}> = ({size, child
 	);
 };
 
-const Price: React.FC<{lvl: string; sub: string; old: number; now: number; v: boolean}> = ({lvl, sub, old, now, v}) => (
+const Price: React.FC<{lvl: string; sub: string[]; old: number; now: number; v: boolean}> = ({lvl, sub, old, now, v}) => (
 	<div style={{flex: 1, background: M.white, borderRadius: 30, overflow: 'hidden', boxShadow: '0 16px 34px rgba(0,0,0,0.35)', display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
 		<div style={{width: '100%', background: M.ink, color: M.white, textAlign: 'center', padding: v ? '14px 0 10px' : '10px 0 8px'}}>
-			<div style={{fontFamily: F.latin, fontWeight: 900, fontSize: v ? 54 : 46, lineHeight: 1}}>{lvl}</div>
-			<div style={{fontFamily: F.latin, fontWeight: 700, fontSize: v ? 24 : 21, opacity: 0.8, marginTop: 4}}>{sub}</div>
+			<div style={{fontFamily: F.latin, fontWeight: 900, fontSize: v ? 58 : 50, lineHeight: 1}}>{lvl}</div>
+			<div style={{fontFamily: F.latin, fontWeight: 800, fontSize: v ? 24 : 21, color: M.orange, marginTop: 6}}>{sub[0]}</div>
+			<div style={{fontFamily: F.latin, fontWeight: 700, fontSize: v ? 21 : 18, opacity: 0.75}}>{sub[1]}</div>
 		</div>
-		<div style={{position: 'relative', fontFamily: F.latin, fontWeight: 800, fontSize: v ? 44 : 38, color: '#8A817A', marginTop: v ? 16 : 10}}>
+		<div style={{position: 'relative', fontFamily: F.latin, fontWeight: 800, fontSize: v ? 36 : 31, color: '#8A817A', marginTop: v ? 14 : 8}}>
 			{old} DT
 			<div style={{position: 'absolute', left: -8, right: -8, top: '50%', height: 7, background: RED, borderRadius: 4, transform: 'rotate(-10deg)'}} />
 		</div>
-		<div style={{fontFamily: F.latin, fontWeight: 900, fontSize: v ? 96 : 82, color: M.orange, lineHeight: 1, margin: v ? '4px 0 18px' : '2px 0 12px'}}>
+		<div style={{fontFamily: F.latin, fontWeight: 900, fontSize: v ? 76 : 64, color: M.orange, lineHeight: 1, margin: v ? '4px 0 16px' : '2px 0 10px'}}>
 			{now}
-			<span style={{fontSize: v ? 40 : 34}}> DT</span>
+			<span style={{fontSize: v ? 30 : 26}}> DT</span>
 		</div>
 	</div>
 );
@@ -111,10 +112,11 @@ const Poster: React.FC<{fmt: Fmt}> = ({fmt}) => {
 				</div>
 
 				{/* prix barrés */}
-				<div style={{display: 'flex', gap: 16}}>
-					<Price lvl="A1" sub="complet (A1.1 + A1.2)" old={700} now={500} v={v} />
-					<Price lvl="A2" sub="complet" old={700} now={500} v={v} />
-					<Price lvl="B1 / B2" sub="100 heures" old={850} now={700} v={v} />
+				<div style={{display: 'flex', gap: 12}}>
+					<Price lvl="A1" sub={['A1.1 + A1.2', 'complet']} old={700} now={500} v={v} />
+					<Price lvl="A2" sub={['A2.1 + A2.2', 'complet']} old={700} now={500} v={v} />
+					<Price lvl="B1" sub={['B1.1 + B1.2', '100 heures']} old={850} now={700} v={v} />
+					<Price lvl="B2" sub={['B2.1 + B2.2', '100 heures']} old={850} now={700} v={v} />
 				</div>
 
 				{/* horaires */}
