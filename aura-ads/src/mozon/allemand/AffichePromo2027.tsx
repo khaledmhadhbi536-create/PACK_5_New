@@ -7,8 +7,8 @@ import {M} from '../themeMozon';
 
 /**
  * Affiche « PROMO 2027 » · allemand · Al Mozon × Mikaels (Radès). 4:5 (WhatsApp / fil) et 9:16 (Stories / statut).
- * Infos client (28/12/2026) : démarrage 4 janvier 2027 ; A1 complet (A1.1 + A1.2) 500 DT au lieu de 700 ;
- * A2 complet (A2.1 + A2.2) 500 au lieu de 700 ; B1 (B1.1 + B1.2) et B2 (B2.1 + B2.2), 100 h, 700 au lieu de 850 ; offre limitée.
+ * Infos client (28/12/2026) : démarrage 4 janvier 2027 ; A1 complet (A1.1 + A1.2, 60 h) 500 DT au lieu de 700 ;
+ * A2 complet (A2.1 + A2.2, 60 h) 500 au lieu de 700 ; B1 (B1.1 + B1.2) et B2 (B2.1 + B2.2), 100 h, 700 au lieu de 850 ; offre limitée.
  * Horaires : accéléré lun → ven 14h-17h ; soir A ven, dim, lun 18h-21h ; soir B mar, jeu, dim 18h30-21h30 ; week-end sam & dim 9h-13h.
  * Choc visuel : étoile « −200 DT », prix barrés en rouge, « 2027 » géant.
  */
@@ -113,8 +113,8 @@ const Poster: React.FC<{fmt: Fmt}> = ({fmt}) => {
 
 				{/* prix barrés */}
 				<div style={{display: 'flex', gap: 12}}>
-					<Price lvl="A1" sub={['A1.1 + A1.2', 'complet']} old={700} now={500} v={v} />
-					<Price lvl="A2" sub={['A2.1 + A2.2', 'complet']} old={700} now={500} v={v} />
+					<Price lvl="A1" sub={['A1.1 + A1.2', 'complet · 60 heures']} old={700} now={500} v={v} />
+					<Price lvl="A2" sub={['A2.1 + A2.2', 'complet · 60 heures']} old={700} now={500} v={v} />
 					<Price lvl="B1" sub={['B1.1 + B1.2', '100 heures']} old={850} now={700} v={v} />
 					<Price lvl="B2" sub={['B2.1 + B2.2', '100 heures']} old={850} now={700} v={v} />
 				</div>
