@@ -1,0 +1,62 @@
+[
+ {
+  "ligne": 1,
+  "voix": "en",
+  "debut": 0.0
+ },
+ {
+  "ligne": 2,
+  "voix": "tn",
+  "debut": 2.25
+ },
+ {
+  "ligne": 3,
+  "voix": "tn",
+  "debut": 7.0
+ },
+ {
+  "ligne": 4,
+  "voix": "en",
+  "debut": 12.39
+ },
+ {
+  "ligne": 6,
+  "voix": "en",
+  "debut": 14.35
+ },
+ {
+  "ligne": 8,
+  "voix": "en",
+  "debut": 16.85
+ },
+ {
+  "ligne": 10,
+  "voix": "en",
+  "debut": 18.66
+ },
+ {
+  "ligne": 13,
+  "voix": "tn",
+  "debut": 20.51
+ },
+ {
+  "ligne": 14,
+  "voix": "en",
+  "debut": 26.42
+ },
+ {
+  "ligne": 15,
+  "voix": "tn",
+  "debut": 28.47
+ },
+ {
+  "ligne": 16,
+  "voix": "tn",
+  "debut": 30.24
+ },
+ {
+  "ligne": 17,
+  "voix": "tn",
+  "debut": 38.75
+ }
+]

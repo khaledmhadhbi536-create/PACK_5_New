@@ -1,0 +1,87 @@
+[
+ {
+  "ligne": 1,
+  "voix": "en",
+  "debut": 0.0
+ },
+ {
+  "ligne": 2,
+  "voix": "tn",
+  "debut": 2.25
+ },
+ {
+  "ligne": 3,
+  "voix": "tn",
+  "debut": 7.0
+ },
+ {
+  "ligne": 4,
+  "voix": "en",
+  "debut": 12.39
+ },
+ {
+  "ligne": 5,
+  "voix": "tn",
+  "debut": 14.45
+ },
+ {
+  "ligne": 6,
+  "voix": "en",
+  "debut": 19.11
+ },
+ {
+  "ligne": 7,
+  "voix": "tn",
+  "debut": 21.7
+ },
+ {
+  "ligne": 8,
+  "voix": "en",
+  "debut": 26.33
+ },
+ {
+  "ligne": 9,
+  "voix": "tn",
+  "debut": 28.23
+ },
+ {
+  "ligne": 10,
+  "voix": "en",
+  "debut": 32.93
+ },
+ {
+  "ligne": 11,
+  "voix": "tn",
+  "debut": 34.77
+ },
+ {
+  "ligne": 12,
+  "voix": "tn",
+  "debut": 39.28
+ },
+ {
+  "ligne": 13,
+  "voix": "tn",
+  "debut": 44.88
+ },
+ {
+  "ligne": 14,
+  "voix": "en",
+  "debut": 50.79
+ },
+ {
+  "ligne": 15,
+  "voix": "tn",
+  "debut": 52.85
+ },
+ {
+  "ligne": 16,
+  "voix": "tn",
+  "debut": 54.61
+ },
+ {
+  "ligne": 17,
+  "voix": "tn",
+  "debut": 63.12
+ }
+]
